@@ -1,1 +1,1 @@
-Punto 1
+Barra lateral
