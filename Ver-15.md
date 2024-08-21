@@ -1,4 +1,4 @@
-Pagina de prueba
+En la medida "Emoticón" se cambia lo siguiente, ver antes vs ahora
 
 Antes 
 
