@@ -68,6 +68,30 @@ Se cambia el tipo de visualización y se actualizó el objetivo de 120% a 100%
 
 ![image](https://github.com/user-attachments/assets/b354dd10-eb3e-4032-8aa3-e3742ed3548e)
 
+# Emaint - Tickets Abiertos
+
+**Antes**
+
+![image](https://github.com/user-attachments/assets/ab4a5aae-fdcd-41ae-a4c2-5605ba534f60)
+
+**Ahora**
+
+![image](https://github.com/user-attachments/assets/2b62270e-429c-41ed-be5e-056a3f5afd7c)
+
+Se agrega la columna "Fecha de registro" + la columna "Días en espera", esta última es una medida, a continuación el código
+
+`Días en espera = 
+// Cálculo de la diferencia en días entre la fecha de registro más reciente y hoy
+DATEDIFF(
+    // Obtiene la fecha de registro más reciente de la columna 'Fecha de Registro'
+    MAX('6 Emaint'[Fecha de Registro]),
+    // Obtiene la fecha actual
+    TODAY(),
+    // Especifica que queremos la diferencia en días
+    DAY
+)`
+
+
 
 
 
