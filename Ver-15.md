@@ -21,14 +21,17 @@ SWITCH(
 
 **Ahora**
 
-`Emoticón = 
+<pre>
+  <code>
+ Emoticón = 
 SWITCH(
     TRUE(),
     [Calificación General] < 0.50, "😡",
     [Calificación General] <= 0.80, "😨",  -- Aseguramos que los valores entre 0.50 y 0.99 sean considerados "😨"
     [Calificación General] >= 0.90, "😃",
     [Calificación General] = 1, "🤩"`
-
+</code>
+</pre>
 
 # Calificación General por Nave
 
