@@ -5,14 +5,17 @@ En la medida "Emoticón" se cambia lo siguiente, ver antes vs ahora
 
 **Antes**
 
-`Emoticón = 
+<pre>
+  <code>
+ Emoticón = 
 SWITCH(
     TRUE(),
     [Calificación General] < 0.50, "😢",
     [Calificación General] <= 0.99, "😨",  -- Aseguramos que los valores entre 0.50 y 0.99 sean considerados "😨"
     [Calificación General] >= 0.1, "😃"
 )`
-
+</code>
+</pre>
 
 
 
@@ -80,7 +83,9 @@ Se cambia el tipo de visualización y se actualizó el objetivo de 120% a 100%
 
 Se agrega la columna "Fecha de registro" + la columna "Días en espera", esta última es una medida, a continuación el código
 
-`Días en espera = 
+<pre>
+  <code>
+Días en espera = 
 // Cálculo de la diferencia en días entre la fecha de registro más reciente y hoy
 DATEDIFF(
     // Obtiene la fecha de registro más reciente de la columna 'Fecha de Registro'
@@ -89,7 +94,21 @@ DATEDIFF(
     TODAY(),
     // Especifica que queremos la diferencia en días
     DAY
-)`
+)
+</code>
+</pre>
+
+
+# Detalle % Cumplimiento en Medidas Realizadas
+
+**Antes**
+
+![image](https://github.com/user-attachments/assets/76005fd3-87e2-4339-8470-d1ef38c44dda)
+
+**Ahora**
+
+![image](https://github.com/user-attachments/assets/9e430ba2-7eca-423d-84d3-2a4416b53403)
+
 
 
 
